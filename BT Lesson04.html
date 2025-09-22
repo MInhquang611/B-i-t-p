@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* CSS Bài 1 */
+    .menungang>ul {
+        display: flex;
+    }
+
+    .menungang ul {
+        list-style: none;
+        padding: 0;
+        margin: 0px;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .menungang>ul>li {
+        background-color: rgb(173, 172, 172);
+        padding: 15px;
+        position: relative;
+        border-left: 1px solid red;
+    }
+
+    .menungang>ul>li:first-child {
+        border-left: none;
+    }
+
+    .menungang ul>li:hover {
+        background-color: green;
+    }
+
+    .menungang ul>li:hover>a {
+        color: white;
+    }
+
+    /* CSS bài 2 */
+    .menudoc_title {
+        background-color: red;
+        border: 2px solid black;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        color: yellow;
+        padding: 10px 10px;
+        position: relative;
+    }
+
+    #menubt2 ul {
+        list-style: none;
+        padding: 0;
+        margin: 0px;
+    }
+
+    #menubt2 {
+        width: 159px;
+        border: 2px solid;
+        background-color: gainsboro;
+    }
+
+    #menubt2 ul>li:hover {
+        background-color: green;
+    }
+
+    #menubt2 ul>li:hover>a {
+        color: yellow;
+    }
+
+    .menubox li+li {
+        border-top: 1px solid rgb(187, 179, 179);
+    }
+
+    /* CSS bài 3 */
+    #submenub3 {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 219px;
+        border: 1px solid black;
+        border-top: none;
+        border-bottom-right-radius: 5px;
+        border-bottom-left-radius: 5px;
+        background-color: rgb(187, 179, 179);
+    }
+
+    #submenub3>ul>li {
+        padding: 8px;
+
+    }
+
+    .menungang ul>li:hover #submenub3 {
+        display: block;
+    }
+
+    /* CSS bài 4 */
+    
+    .menuchab4>ul {
+        list-style: none;
+    }
+</style>
+
+<body>
+    <!-- Bài 1 -->
+
+    <nav id="menubt1" class="menungang">
+        <ul>
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="#">Sản phẩm</a></li>
+            <li><a href="#">Dịch vụ</a></li>
+            <li><a href="#">Hỗ trợ</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <!-- Bài 2 -->
+    <nav id="menubt2" class="menudoc">
+        <div class="menudoc_title"><b>DANH MỤC</b></div>
+        <ul>
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="#">Sản phẩm</a></li>
+            <li><a href="#">Dịch vụ</a></li>
+            <li><a href="#">Hỗ trợ</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <!-- Bài 3 -->
+    <nav id="menub3" class="menungang">
+        <ul>
+            <li><a href="#">Trang chủ</a></li>
+            <li>
+                <a href="#">Khoá học</a>
+                <nav id="submenub3">
+                    <ul>
+                        <li><a href="#">Lập trình web PHP và MySQL</a></li>
+                        <li><a href="#">Lập trình web NetCore</a></li>
+                        <li><a href="#">Lập trình web Java SpringBoot</a></li>
+                    </ul>
+                </nav>
+            </li>
+            <li><a href="#">Dịch vụ</a></li>
+            <li><a href="#">Hỗ trợ</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <!-- Bài 4 -->
+    <nav id="menubt4" class="menuchab4">
+        <ul>
+            <li><a href="#">Điện máy</a></li>
+            <li><a href="#">Đồ gia dụng</a></li>
+            <li>
+                <a href="#">Công cụ & Dụng cụ</a>
+                <nav id="megamenub4" class="megamenub4">
+                    <nav id="submenu1_b4" class="submenu1_b4">
+                        <h5>Máy Khoan</h5>
+                        <ul>
+                            <li><a href="#">Máy khoan pin</a></li>
+                            <li><a href="#">Máy khoan động lực</a></li>
+                            <li><a href="#">Máy khoan bê tông, Máy khoan búa</a></li>
+                            <li><a href="#">Máy đục bê tông</a></li>
+                            <li><a href="#">Máy khoan cầm tay gia đình</a></li>
+                            <li><a href="#">Máy khoan mini</a></li>
+                            <li><a href="#">Máy khoan rút lõi bê tông</a></li>
+                            <li><a href="#">Máy khoan góc</a></li>
+                            <li><a href="#">Máy khoan bàn</a></li>
+                            <li><a href="#">Máy khoan từ</a></li>
+                            <li><a href="#">Máy bơm nước chạy dầu</a></li>
+                            <li><a href="#">Máy bơm nước chạy xăng</a></li>
+                            <li><a href="#">Máy gieo hạt</a></li>
+                        </ul>
+                    </nav>
+                    <h5>Máy hàn điện tử</h5>
+                    <nav id="submenu2_b4" class="submenu2_b4">
+                        <ul>
+                            <li><a href="#">Máy hàn que</a></li>
+                            <li><a href="#">Máy cắt Plasma</a></li>
+                            <li><a href="#">Máy hàn Tig</a></li>
+                            <li><a href="#">Máy hàn Mag</a></li>
+                            <li><a href="#">Máy hàn Mig</a></li>
+                            <li><a href="#">Máy hàn đa năng</a></li>
+                            <li><a href="#">Biến thế hàn</a></li>
+                            <li><a href="#">Máy hàn công nghiệp</a></li>
+                        </ul>
+                    </nav>
+                </nav>
+            </li>
+            <li><a href="#">Y tế & Sức khoẻ</a></li>
+            <li><a href="#">Thể thao & Ngoài trời</a></li>
+            <li><a href="#">Thiết bị văn phòng</a></li>
+            <li><a href="#">Thiết bị, sổ, phụ kiện</a></li>
+            <li><a href="#">Thiết bị công nghiệp</a></li>
+            <li><a href="#">Nhà cửa & Đời sống</a></li>
+        </ul>
+    </nav>
+</body>
+
+</html>
